@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Make Your Brick - custom bricks, made to order</title>
+  <meta name="description" content="Design your own bricks: any size, odd shapes, lots of colours. They fit the bricks you already have. Price shown as you build. Made in Pune. Coming soon.">
+  <link rel="canonical" href="https://www.makeyourbrick.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.makeyourbrick.com/">
+  <meta property="og:title" content="Make Your Brick - coming soon">
+  <meta property="og:description" content="Bricks nobody sells, made just for you. Any size, odd shapes, lots of colours.">
+  <meta property="og:image" content="https://www.makeyourbrick.com/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FAF6EC">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='12' width='28' height='16' rx='2' fill='%23EFCF20'/%3E%3Crect x='6' y='6' width='8' height='7' rx='1.5' fill='%23EFCF20'/%3E%3Crect x='18' y='6' width='8' height='7' rx='1.5' fill='%23EFCF20'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FAF6EC;
+      --card: #FFFFFF;
+      --ink: #1F1B2D;
+      --muted: #5E5870;
+      --line: #E8E1CF;
+      --yellow: #EFCF20;
+      --purple: #A083D5;
+      --purple-ink: #5B3FA0;
+      --red: #E2463B;
+      --teal: #2BA59B;
+      --blue: #3A6FD8;
+      --wa: #1FA855;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 400 17px/1.6 "Open Sans", system-ui, sans-serif;
+    }
+    h1, h2, h3, .wordmark, .btn { font-family: Montserrat, system-ui, sans-serif; }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: var(--purple-ink); }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+    header { padding: 22px 0; }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .wordmark { font-weight: 800; font-size: 22px; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; display: flex; align-items: center; gap: 10px; }
+    .wordmark .b { color: var(--purple-ink); }
+    .mark { width: 30px; height: 24px; position: relative; }
+    .mark::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 15px; background: var(--yellow); border-radius: 4px; }
+    .mark i { position: absolute; top: 2px; width: 9px; height: 7px; background: var(--yellow); border-radius: 3px 3px 0 0; }
+    .mark i:first-child { left: 4px; } .mark i:last-child { right: 4px; }
+    .ig { font: 600 15px Montserrat, sans-serif; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+    .ig svg { width: 20px; height: 20px; }
+
+    .hero { display: grid; grid-template-columns: 1fr 1.15fr; gap: 40px; align-items: center; padding: 24px 0 56px; }
+    .pill { display: inline-block; background: var(--ink); color: var(--yellow); font: 700 13px Montserrat, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; }
+    h1 { font-size: clamp(38px, 5.6vw, 64px); line-height: 1.04; letter-spacing: -0.03em; margin: 18px 0 18px; font-weight: 800; }
+    h1 .hl { background: linear-gradient(transparent 62%, var(--yellow) 62%, var(--yellow) 92%, transparent 92%); }
+    .lede { font-size: 19px; color: var(--muted); margin: 0 0 28px; max-width: 34em; }
+    .ctas { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 17px; padding: 15px 22px; border-radius: 14px; text-decoration: none; border: 2px solid transparent; }
+    .btn svg { width: 22px; height: 22px; flex: none; }
+    .btn-wa { background: var(--wa); color: #fff; box-shadow: 0 4px 0 #157a3d; }
+    .btn-wa:active { transform: translateY(2px); box-shadow: 0 2px 0 #157a3d; }
+    .btn-line { color: var(--ink); border-color: var(--ink); }
+    .small { font-size: 14px; color: var(--muted); margin: 14px 0 0; }
+    .hero-img { border-radius: 28px; overflow: hidden; }
+
+    section { padding: 56px 0; }
+    h2 { font-size: clamp(28px, 3.6vw, 40px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 10px; font-weight: 800; }
+    .sub { color: var(--muted); margin: 0 0 32px; max-width: 40em; }
+
+    .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 18px 22px; }
+    .card .pic { height: 170px; display: flex; align-items: center; justify-content: center; margin-bottom: 10px; }
+    .card .pic img { max-height: 100%; max-width: 100%; width: auto; height: auto; object-fit: contain; }
+    .card h3 { margin: 0 0 4px; font-size: 19px; font-weight: 700; }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: s; }
+    .step { border-top: 6px solid var(--c); padding-top: 16px; }
+    .step::before { counter-increment: s; content: counter(s); font: 800 15px Montserrat, sans-serif; color: var(--c); }
+    .step h3 { margin: 4px 0 6px; font-size: 20px; font-weight: 700; }
+    .step p { margin: 0; color: var(--muted); }
+
+    .fit { background: var(--ink); color: #F3EEFF; border-radius: 28px; padding: 44px; display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px; align-items: center; }
+    .fit h2 { color: #fff; }
+    .fit p { color: #CFC6E6; margin: 0 0 12px; }
+    .fit .ctas { margin-top: 20px; }
+    .fit .btn-line { color: #fff; border-color: #fff; }
+    .fit-img { background: #2C2640; border-radius: 20px; padding: 24px; }
+
+    footer { padding: 40px 0 56px; color: var(--muted); font-size: 14px; }
+    footer .wrap { border-top: 1px solid var(--line); padding-top: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; }
+    footer p { margin: 0; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; gap: 28px; padding-top: 8px; }
+      .hero-img { order: -1; }
+      .cards { grid-template-columns: repeat(2, 1fr); }
+      .fit { grid-template-columns: 1fr; padding: 32px 24px; }
+    }
+    @media (max-width: 640px) {
+      .wrap { padding: 0 16px; }
+      body { font-size: 16px; }
+      .lede { font-size: 17px; }
+      .ig span { display: none; }
+      .steps { grid-template-columns: 1fr; }
+      .cards { gap: 12px; }
+      .card { padding: 12px 12px 16px; }
+      .card h3 { font-size: 17px; }
+      .card .pic { height: 120px; }
+      .btn { width: 100%; justify-content: center; }
+      section { padding: 40px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="wordmark" href="/" aria-label="Make Your Brick home"><span class="mark" aria-hidden="true"><i></i><i></i></span><span>makeyour<span class="b">brick</span></span></a>
+      <a class="ig" href="https://www.instagram.com/makeyourbrickofficial/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        <span>@makeyourbrickofficial</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <span class="pill">Coming soon</span>
+        <h1>Bricks nobody sells. <span class="hl">Made just for you.</span></h1>
+        <p class="lede">Design your own bricks: any size, odd shapes, lots of colours. They click onto the bricks you already have. You see the price as you build, and we print it in Pune.</p>
+        <div class="ctas">
+          <a class="btn btn-wa wa-link" href="https://wa.me/917558783018?text=Hi!%20Please%20tell%20me%20when%20Make%20Your%20Brick%20opens." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s1 2.6 1.1 2.7c.1.2 1.9 2.9 4.6 4.1 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>
+            Tell me when it opens
+          </a>
+          <a class="btn btn-line" href="https://www.instagram.com/makeyourbrickofficial/" target="_blank" rel="noopener">Follow on Instagram</a>
+        </div>
+        <p class="small">Opens WhatsApp with a message ready to send. We'll let you know when the builder is live.</p>
+      </div>
+      <div class="hero-img">
+        <img src="img/hero.webp" width="1600" height="1000" alt="A scatter of colourful custom bricks: a long teal plate, a tall blue brick, a red slope, a purple round brick and an orange corner plate on a yellow brick.">
+      </div>
+    </div>
+
+    <section>
+      <div class="wrap">
+        <h2>The pieces you could never find</h2>
+        <p class="sub">Sets come with the shapes the set needs. Your build needs something else. Pick a shape, set the size, choose a colour.</p>
+        <div class="cards">
+          <div class="card"><div class="pic"><img src="img/plate1x6.webp" width="192" height="393" alt="Long teal 1 by 6 plate"></div><h3>Any length</h3><p>1x6, 1x12, 2x10. Plates and bricks in the sizes you need.</p></div>
+          <div class="card"><div class="pic"><img src="img/tall1x2.webp" width="416" height="370" alt="Tall blue 1 by 2 brick"></div><h3>Any height</h3><p>Three bricks tall in one piece. Pillars, walls, towers.</p></div>
+          <div class="card"><div class="pic"><img src="img/slope2x3.webp" width="430" height="324" alt="Red sloped brick"></div><h3>Slopes</h3><p>Roofs, ramps and noses at the angle you want.</p></div>
+          <div class="card"><div class="pic"><img src="img/round2x2.webp" width="477" height="336" alt="Purple round brick"></div><h3>Rounds and corners</h3><p>Curves, L-shapes and the odd bits that finish a build.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>How it will work</h2>
+        <p class="sub">No account, no waiting for a quote.</p>
+        <div class="steps">
+          <div class="step" style="--c: var(--purple-ink)"><h3>Build it</h3><p>Pick a shape, then change the size and colour. You see your brick in 3D as you go.</p></div>
+          <div class="step" style="--c: var(--red)"><h3>See the price</h3><p>The price updates with every change, before you check out.</p></div>
+          <div class="step" style="--c: var(--teal)"><h3>We print and ship</h3><p>Made to order in our Pune studio and delivered across India.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="fit">
+          <div>
+            <h2>Made to click, not just to look</h2>
+            <p>A brick is only good if it holds. Before we sell a single piece, we test the fit against real bricks on every printer we use, then test it again after a week in Indian heat.</p>
+            <p>The builder opens once the fit is right.</p>
+            <div class="ctas">
+              <a class="btn btn-wa wa-link" href="https://wa.me/917558783018?text=Hi!%20Please%20tell%20me%20when%20Make%20Your%20Brick%20opens." target="_blank" rel="noopener">Tell me when it opens</a>
+            </div>
+          </div>
+          <div class="fit-img"><img src="img/corner3x3.webp" width="487" height="314" alt="Orange L-shaped corner plate" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Make Your Brick is made by <a href="https://www.layerweaver.com/">LayerWeaver</a>, a 3D printing studio in Pune.</p>
+      <p>For ages 14 and up. Fits standard building bricks. Not made, approved or sponsored by any toy brand.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
